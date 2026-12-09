@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>flipt.cz – komunita resellerů</title>
+<meta name="description" content="Monitory, instore stock, carting, návody a spreadsheety dodavatelů. Česká komunita resellerů na Discordu.">
+<meta name="theme-color" content="#09070F">
+<meta property="og:title" content="flipt.cz – komunita resellerů">
+<meta property="og:description" content="Kup levně. Prodej chytře. Monitory, carting a návody na jednom Discordu.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-dc" viewBox="0 0 24 24"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.1.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></symbol></svg>
+
+<header class="header">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="flipt.cz – domů">flipt<i></i></a>
+    <nav class="nav" id="nav" aria-label="Hlavní menu">
+      <a href="#funkce">Funkce</a>
+      <a href="#niche">Niche &amp; návody</a>
+      <a href="#kalendar">Kalendář</a>
+      <a href="#komunita">Komunita</a>
+      <a href="#cenik">Ceník</a>
+      <a href="#cenik" class="nav-cta" data-link="discord" hidden>Připojit se na Discord</a>
+    </nav>
+    <div class="head-ctas">
+      <a href="#cenik" class="btn btn-sm-ghost">Ceník</a>
+      <a href="#cenik" class="btn btn-light" data-link="discord" aria-label="Připojit se na Discord"><svg class="ico" aria-hidden="true"><use href="#i-dc"/></svg><span class="lbl">Připojit se</span> <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Otevřít menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="blob-a" aria-hidden="true"></div>
+  <div class="blob-b" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="pill-live in"><b></b>LIVE MONITORING · CZ / SK / EU</div>
+        <h1 class="h1 in" style="animation-delay:.08s">Kup levně.<br>Prodej <span class="rot" id="rot" aria-live="off"></span></h1>
+        <p class="hero-sub in" style="animation-delay:.16s">Monitory, instore stock, carting, návody a spreadsheety dodavatelů. Pokémoni, elektronika, sneakers, collectibles i auta. Na jednom Discordu, s lidmi, kteří flipují taky.</p>
+        <div class="ctas in" style="animation-delay:.24s">
+          <a href="#cenik" class="btn btn-primary" data-link="discord"><svg class="ico" aria-hidden="true"><use href="#i-dc"/></svg>Připojit se na Discord <span class="arr" aria-hidden="true">→</span></a>
+          <a href="#cenik" class="btn btn-ghost">Zobrazit ceník</a>
+        </div>
+        <p class="hero-note in" style="animation-delay:.3s"><span>Free tarif zdarma</span><span>Stačí Discord účet</span><span>[počet] členů</span></p>
+      </div>
+      <div class="stage in" style="animation-delay:.2s">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="ring-dot" aria-hidden="true"></div>
+        <div class="orb" aria-hidden="true"></div>
+        <div class="feed" aria-label="Ukázka živých notifikací">
+          <div class="feed-head"><span>#live-feed</span><span>[počet] monitorů běží</span></div>
+          <div class="feed-list" id="feed"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+<section class="sec" id="funkce">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <div class="eyebrow">(01) Funkce</div>
+        <h2 class="h2">Všechno, co reseller <em class="ser">potřebuje</em>, na jednom místě.</h2>
+      </div>
+      <p class="lead">Ne další chat plný přeposlaných tweetů. Vlastní nástroje, které běží 24/7 a pingnou tě dřív než ostatní.</p>
+    </div>
+    <div class="bento">
+      <article class="card c-wide rv">
+        <div class="glow" style="width:420px;height:420px;right:-140px;top:-160px;background:radial-gradient(circle,rgba(167,139,250,.4),rgba(167,139,250,0) 65%)"></div>
+        <div class="card-in">
+          <div>
+            <div class="label" style="color:var(--v)">Online monitory</div>
+            <h3 class="h3 lg">Každý niche, vlastní kanál.</h3>
+            <p style="max-width:440px">Restocky e-shopů, nové inzeráty pod tržní cenou, raffle a preordery. Notifikace na Discord i do mobilu.</p>
+          </div>
+          <div class="log" aria-hidden="true">
+            <div><span>09:41:02</span><span style="color:var(--v)">#pokemon</span><b>RESTOCK</b><span>[produkt] · [obchod]</span></div>
+            <div><span>09:41:07</span><span style="color:var(--b)">#bazos</span><b>NOVÝ</b><span>[model] · [Kč]</span></div>
+            <div><span>09:41:15</span><span style="color:var(--p)">#sneakers</span><b>RAFFLE</b><span>[model] · otevřeno</span></div>
+          </div>
+          <div class="tags"><span>#pokemon</span><span>#elektronika</span><span>#sneakers</span><span>#bazos</span><span>#vinted</span><span>#auta</span><span>#collectibles</span><span class="add">+ vlastní filtr</span></div>
+        </div>
+      </article>
+
+      <article class="card c-sm rv">
+        <div class="glow" style="width:360px;height:360px;left:-120px;bottom:-180px;background:radial-gradient(circle,rgba(240,171,252,.35),rgba(240,171,252,0) 65%)"></div>
+        <div class="card-in" style="gap:0">
+          <div class="label" style="color:var(--p)">Instore stock</div>
+          <h3 class="h3" style="margin-bottom:22px">Co je skladem na pobočce za rohem.</h3>
+          <div class="rows">
+            <div class="row"><div><strong>Pokémon – [produkt]</strong><small>[Obchod] · Praha</small></div><span class="badge" style="background:var(--p);color:var(--bg)">[počet] ks</span></div>
+            <div class="row"><div><strong>LEGO – [set]</strong><small>[Obchod] · Brno</small></div><span class="badge" style="background:var(--bg);color:var(--mu)">vyprodáno</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card c-sm rv">
+        <div class="glow" style="width:360px;height:360px;right:-160px;bottom:-160px;background:radial-gradient(circle,rgba(124,196,255,.32),rgba(124,196,255,0) 65%)"></div>
+        <div class="card-in" style="gap:0">
+          <div class="label" style="color:var(--b)">Carting</div>
+          <h3 class="h3">Jeden klik z notifikace do košíku.</h3>
+          <p style="font-size:15px;margin-bottom:28px">Ty už jen zaplatíš. Obchody: [seznam]</p>
+          <div class="notif">
+            <div class="notif-top"><span>RESTOCK · [OBCHOD]</span><span>právě teď</span></div>
+            <strong>Pokémon TCG – [produkt]</strong><br>
+            <span class="cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l3 12h11l2-8H7"/></svg>Do košíku</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card c-mid rv">
+        <div class="glow" style="width:380px;height:380px;right:-160px;top:-160px;background:radial-gradient(circle,rgba(201,182,255,.35),rgba(201,182,255,0) 65%)"></div>
+        <div class="card-in" style="gap:0">
+          <div class="label" style="color:var(--v2)">Resell kalkulačka</div>
+          <div class="calc">
+            <label><span><span>Nákup</span><output id="o-buy"></output></span><input type="range" id="buy" min="0" max="10000" step="50" value="1200"></label>
+            <label><span><span>Prodej</span><output id="o-sell"></output></span><input type="range" id="sell" min="0" max="15000" step="50" value="1900"></label>
+            <label><span><span>Poplatky a doprava</span><output id="o-fees"></output></span><input type="range" id="fees" min="0" max="2000" step="10" value="150"></label>
+          </div>
+          <div class="profit"><span style="color:var(--mu);font-size:14px">Čistý profit</span><strong id="profit" aria-live="polite"></strong></div>
+          <div class="roi">ROI <span id="roi"></span></div>
+        </div>
+      </article>
+
+      <article class="card c-wide2 rv">
+        <div class="glow" style="width:420px;height:420px;left:30%;bottom:-260px;background:radial-gradient(circle,rgba(167,139,250,.35),rgba(167,139,250,0) 65%)"></div>
+        <div class="card-in" style="gap:22px">
+          <div><div class="label" style="color:var(--v)">Spreadsheety dodavatelů</div><h3 class="h3" style="margin:0">Ověření dodavatelé, pravidelně aktualizovaní.</h3></div>
+          <div class="table-box">
+            <table>
+              <thead><tr><th>DODAVATEL</th><th>KATEGORIE</th><th>ZEMĚ</th><th>MIN. OBJ.</th><th>STAV</th></tr></thead>
+              <tbody>
+                <tr><td>[Dodavatel]</td><td>Pokémon sealed</td><td>[země]</td><td class="mono">[Kč]</td><td><span class="ok">Ověřeno</span></td></tr>
+                <tr><td>[Dodavatel]</td><td>Elektronika</td><td>[země]</td><td class="mono">[Kč]</td><td><span class="ok">Ověřeno</span></td></tr>
+                <tr><td>[Dodavatel]</td><td>Sneakers</td><td>[země]</td><td class="mono">[Kč]</td><td><span class="wait">Testujeme</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <article class="card c-xs rv">
+        <div class="glow" style="width:340px;height:340px;right:-140px;top:-140px;background:radial-gradient(circle,rgba(240,171,252,.3),rgba(240,171,252,0) 65%)"></div>
+        <div class="card-in" style="gap:0">
+          <div class="label" style="color:var(--p)">Skripty na míru</div>
+          <h3 class="h3" style="margin-bottom:20px">Hlídáš, co chceš ty.</h3>
+          <div class="code" aria-hidden="true"><span style="color:var(--v2)">watch</span>(<span style="color:var(--p)">"bazos"</span>, {<br>&nbsp;&nbsp;q: <span style="color:var(--p)">"[model]"</span>,<br>&nbsp;&nbsp;max: <span style="color:var(--b)">[Kč]</span>,<br>&nbsp;&nbsp;ping: <span style="color:var(--b)">true</span><br>})</div>
+        </div>
+      </article>
+    </div>
+    <div class="band rv">
+      <div>
+        <h3>Vyzkoušej monitory <em class="ser">zdarma</em>.</h3>
+        <p>Připoj se na Discord ve Free tarifu a podívej se, jak to u nás chodí. Na placený tarif přejdeš, až budeš chtít.</p>
+      </div>
+      <div class="ctas">
+        <a href="#cenik" class="btn btn-primary" data-link="discord"><svg class="ico" aria-hidden="true"><use href="#i-dc"/></svg>Připojit se zdarma <span class="arr" aria-hidden="true">→</span></a>
+        <a href="#cenik" class="btn btn-ghost">Porovnat tarify</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="niche">
+  <div class="wrap">
+    <div class="rv" style="margin-bottom:56px">
+      <div class="eyebrow">(02) Niche &amp; návody</div>
+      <h2 class="h2">Vyber si, co chceš <em class="ser">flipovat</em>.</h2>
+    </div>
+    <div class="niche">
+      <div class="niche-list rv" id="niche-list" role="tablist" aria-label="Niche"></div>
+      <div class="panel rv" role="tabpanel" id="niche-panel">
+        <div class="panel-glow" id="panel-glow"></div>
+        <div class="panel-in" id="panel-in">
+          <div class="mini-tags"><span id="p-level"></span><span style="color:var(--mu)">[počet] lekcí</span></div>
+          <h3 id="p-name"></h3>
+          <p class="panel-desc" id="p-desc"></p>
+          <div class="panel-cols">
+            <div><div class="col-label">MONITORY</div><div class="mon" id="p-mon"></div></div>
+            <div><div class="col-label">NÁVODY</div><ol class="guides" id="p-guides"></ol></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="niche-foot rv">
+      <span>Nový v resellingu? Průvodce <u>Začínáme s flipem</u> máš zdarma hned po připojení.</span>
+      <a href="#cenik" class="btn btn-ghost" data-link="discord" style="padding:14px 22px;font-size:15px"><svg class="ico" aria-hidden="true"><use href="#i-dc"/></svg>Otevřít Discord</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="jak">
+  <div class="wrap">
+    <div class="rv" style="margin-bottom:56px">
+      <div class="eyebrow">(03) Jak to funguje</div>
+      <h2 class="h2">Od pingu k <em class="ser">profitu</em>.</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="num">01</div><h3>Připoj se</h3><p>Vyber tarif a přístup na Discord dostaneš automaticky.</p></div>
+      <div class="step rv"><div class="num">02</div><h3>Nastav si niche</h3><p>Zapni kanály, které tě zajímají, a nastav filtry, město i cenu.</p></div>
+      <div class="step rv"><div class="num">03</div><h3>Dostaneš ping</h3><p>Restock, inzerát nebo instore stock. Hned na mobilu, s odkazem do košíku.</p></div>
+      <div class="step rv"><div class="num">04</div><h3>Flipni to</h3><p>Podle návodů prodáš se ziskem a podělíš se v #úspěšné-flipy.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="kalendar">
+  <div class="wrap">
+    <div class="sec-head rv" style="margin-bottom:48px">
+      <div>
+        <div class="eyebrow">(04) Kalendář</div>
+        <h2 class="h2">Žádný drop ti <em class="ser">neuteče</em>.</h2>
+      </div>
+      <div class="legend"><span><i class="dot" style="background:var(--v)"></i>POKÉMON</span><span><i class="dot" style="background:var(--b)"></i>ELEKTRONIKA</span><span><i class="dot" style="background:var(--p)"></i>SNEAKERS</span></div>
+    </div>
+    <div class="cal-wrap">
+      <div class="cal rv">
+        <div class="cal-title" id="cal-title"></div>
+        <div class="dow"><div>PO</div><div>ÚT</div><div>ST</div><div>ČT</div><div>PÁ</div><div>SO</div><div>NE</div></div>
+        <div class="days" id="days"></div>
+      </div>
+      <div class="agenda rv">
+        <div class="mono" style="font-size:12px;letter-spacing:.06em;color:var(--mu)">VYBRANÝ DEN</div>
+        <div class="agenda-date" id="agenda-date"></div>
+        <div id="agenda-list" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="komunita">
+  <div class="wrap">
+    <div class="comm">
+      <div class="comm-copy rv">
+        <div class="eyebrow">(05) Komunita</div>
+        <h2 class="h2">Nejsi na to <em class="ser">sám</em>.</h2>
+        <p class="lead" style="font-size:18px;max-width:460px;margin:0 0 36px">Sdílíme tipy, ceny i chyby, ze kterých se dá poučit. Každý niche má svůj kanál a lidi, kteří mu rozumí.</p>
+        <div class="feat"><span>A</span><div><strong>Chat s resellery</strong><small>Ptej se, raď a obchoduj mezi sebou.</small></div></div>
+        <div class="feat"><span>B</span><div><strong>Market info</strong><small>Trendy, vývoj cen a co se zrovna prodává.</small></div></div>
+        <div class="feat"><span>C</span><div><strong>Live Q&amp;A</strong><small>Společné hovory a rozbory dropů, [frekvence].</small></div></div>
+        <div class="ctas" style="margin-top:32px"><a href="#cenik" class="btn btn-primary" data-link="discord"><svg class="ico" aria-hidden="true"><use href="#i-dc"/></svg>Nakouknout na Discord <span class="arr" aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="dc rv" aria-hidden="true">
+        <div class="dc-glow"></div>
+        <div class="dc-win">
+          <div class="dc-side"><b>flipt</b><div># obecné</div><div class="act"># úspěšné-flipy</div><div># pokemon</div><div># elektronika</div><div># instore-praha</div><div># market-info</div></div>
+          <div class="dc-main">
+            <div class="msg"><span class="ava" style="background:linear-gradient(135deg,#8B6CF0,#F0ABFC)"></span><div><strong>[člen]<small>dnes</small></strong><p>Instore ping fungoval, [produkt] koupen za [Kč].</p><span class="badge" style="display:inline-block;margin-top:8px;background:var(--v);color:var(--bg)">+[Kč] profit</span></div></div>
+            <div class="msg"><span class="ava" style="background:linear-gradient(135deg,#7CC4FF,#A78BFA)"></span><div><strong>[člen]<small>dnes</small></strong><p>Díky návodu na vyjednávání jsem stáhl cenu o [Kč].</p></div></div>
+            <div class="msg"><span class="ava" style="background:linear-gradient(135deg,#F0ABFC,#FFC37A)"></span><div><strong>[člen]<small>dnes</small></strong><p>Kdo jde zítra na release? Sdílím tipy na pobočky.</p></div></div>
+            <div class="dc-input">Napiš do #úspěšné-flipy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cenik">
+  <div class="wrap">
+    <div class="center rv" style="margin-bottom:56px">
+      <div class="eyebrow">(06) Ceník</div>
+      <h2 class="h2">Jeden flip <em class="ser">a máš zaplaceno</em>.</h2>
+    </div>
+    <div class="prices">
+      <div class="card price rv">
+        <div class="label" style="color:var(--mu);margin:0">Free</div>
+        <div class="amt">0 Kč</div>
+        <ul><li>Kalendář dropů</li><li>Komunitní chat</li><li>Ukázky úspěšných flipů</li><li>Úvodní návody</li></ul>
+        <a href="#cenik" class="btn btn-ghost" data-link="discord"><svg class="ico" aria-hidden="true"><use href="#i-dc"/></svg>Připojit se zdarma</a>
+      </div>
+      <div class="featured rv">
+        <div class="price">
+          <div class="top-row"><span class="label" style="color:var(--v2);margin:0">Flipper</span><span class="pop">Nejoblíbenější</span></div>
+          <div class="amt">[CENA]<small> / měsíc</small></div>
+          <ul><li>Všechny online monitory</li><li>Instore stock monitory</li><li>Carting tlačítka</li><li>Všechny návody podle niche</li><li>Spreadsheety dodavatelů</li><li>Resell kalkulačka</li></ul>
+          <a href="#cenik" class="btn btn-primary" data-link="flipper">Chci Flipper <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="card price rv">
+        <div class="label" style="color:var(--mu);margin:0">Pro</div>
+        <div class="amt">[CENA]<small> / měsíc</small></div>
+        <ul><li>Vše z tarifu Flipper</li><li>Vlastní skripty a filtry</li><li>Monitor aut na míru</li><li>Prioritní podpora</li></ul>
+        <a href="#cenik" class="btn btn-ghost" data-link="pro">Chci Pro</a>
+      </div>
+    </div>
+    <p class="price-note rv">Nevíš, který tarif? Začni na Free a <a href="#cenik" data-link="discord">připoj se na Discord</a>. Přejít můžeš kdykoliv.</p>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div class="faq-head rv">
+      <div class="eyebrow">(07) FAQ</div>
+      <h2 class="h2" style="font-size:clamp(38px,4.4vw,64px)">Časté <em class="ser">otázky</em></h2>
+    </div>
+    <div class="faq-list rv">
+      <details><summary>Jak se připojím?<i aria-hidden="true">+</i></summary><p>Klikni na „Připojit se na Discord“, přihlas se svým Discord účtem a jsi uvnitř ve Free tarifu. Placený tarif si aktivuješ [kde a jak].</p></details>
+      <details><summary>Kde komunita běží?<i aria-hidden="true">+</i></summary><p>Na Discordu. Po zaplacení dostaneš přístup automaticky.</p></details>
+      <details><summary>Jak funguje carting?<i aria-hidden="true">+</i></summary><p>Notifikace obsahuje odkaz, který vloží produkt rovnou do košíku. Platbu dokončuješ sám.</p></details>
+      <details><summary>Jsou návody i pro úplné začátečníky?<i aria-hidden="true">+</i></summary><p>Ano. Průvodce Začínáme s flipem tě provede od prvního nákupu po první prodej.</p></details>
+      <details><summary>Můžu členství kdykoliv zrušit?<i aria-hidden="true">+</i></summary><p>[Doplň podmínky zrušení a vracení peněz.]</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="outro">
+  <div class="outro-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="h2 rv">Další drop je <em class="ser">za chvíli</em>.</h2>
+    <div class="ctas" style="justify-content:center">
+      <a href="#cenik" class="btn btn-light" data-link="discord" style="padding:18px 32px;font-size:17px"><svg class="ico" aria-hidden="true"><use href="#i-dc"/></svg>Připojit se na Discord <span class="arr" aria-hidden="true">→</span></a>
+      <a href="#cenik" class="btn btn-ghost">Zobrazit ceník</a>
+    </div>
+    <div class="giant" aria-hidden="true">flipt<i></i></div>
+  </div>
+  <footer class="wrap footer">
+    <span>© 2026 FLIPT.CZ</span>
+    <nav aria-label="Odkazy v patičce"><a href="#cenik" data-link="discord">DISCORD</a><a href="#top">INSTAGRAM</a><a href="#top">TIKTOK</a><a href="#top">PODMÍNKY</a></nav>
+  </footer>
+</section>
+
+<a href="#cenik" class="btn btn-primary sticky-cta" data-link="discord"><svg class="ico" aria-hidden="true"><use href="#i-dc"/></svg>Připojit se na Discord</a>
+
+<script src="js/content.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
